@@ -1,0 +1,11 @@
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\bin\Debug\net10.0\CarRental.Utility.deps.json
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\bin\Debug\net10.0\CarRental.Utility.dll
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\bin\Debug\net10.0\CarRental.Utility.pdb
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\obj\Debug\net10.0\CarRental.Utility.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\obj\Debug\net10.0\CarRental.Utility.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\obj\Debug\net10.0\CarRental.Utility.AssemblyInfo.cs
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\obj\Debug\net10.0\CarRental.Utility.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\obj\Debug\net10.0\CarRental.Utility.dll
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\obj\Debug\net10.0\refint\CarRental.Utility.dll
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\obj\Debug\net10.0\CarRental.Utility.pdb
+C:\Users\Dell\Desktop\Car Rental\CarRentalSystem\CarRental.Utility\obj\Debug\net10.0\ref\CarRental.Utility.dll
